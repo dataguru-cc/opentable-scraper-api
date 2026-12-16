@@ -68,145 +68,266 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "restaurant_id": 0,
-  "name": "string",
-  "url": "https://example.com/...",
+  "restaurant_id": 98928,
+  "name": "The Original Ivy, West End",
+  "url": "https://www.opentable.com/r/the-original-ivy-west-end-london",
   "permanently_closed": false,
-  "cuisine": "string",
+  "cuisine": "British",
   "cuisines": [
-    "string"
+    "British",
+    "Breakfast"
   ],
-  "dining_style": "string",
-  "price_band": "string",
-  "price_level": 0,
-  "currency_symbol": "string",
-  "description": "string",
-  "review_summary": "string",
-  "rating": 0.0,
+  "dining_style": "Casual Elegant",
+  "price_band": "£25 and under",
+  "price_level": 2,
+  "currency_symbol": "£",
+  "description": "The Original Ivy restaurant in the West End, Covent Garden, London, is a British institution that serves classic British dishes with a private room for hire.",
+  "review_summary": "The Original Ivy in West End exudes historic charm, offering \"fantastic first class dining in a historical location.\" Guests rave about the \"beautiful atmosphere, great service, and fantastic food.\" Highlights include \"excellent service\" and \"delicious food,\" making it a \"special place\" for memorable occasions. The staff are noted for being \"attentive without being intrusive,\" ensuring a…",
+  "rating": 4.4,
   "ratings": {
-    "overall": 0.0,
-    "food": 0.0,
-    "service": 0.0,
-    "ambience": 0.0,
-    "value": 0.0,
-    "noise": 0.0
+    "overall": 4.4,
+    "food": 4.5,
+    "service": 4.4,
+    "ambience": 4.5,
+    "value": 4.1,
+    "noise": 3.0
   },
-  "rating_distribution": {},
-  "rated_review_count": 0,
-  "review_count": 0,
-  "recent_bookings": 0,
+  "rating_distribution": {
+    "5": 1640,
+    "4": 396,
+    "3": 240,
+    "2": 95,
+    "1": 77
+  },
+  "rated_review_count": 2448,
+  "review_count": 7158,
+  "recent_bookings": 116,
   "review_tags": [
-    "string"
+    "Good for special occasions",
+    "Charming",
+    "Great for fine wines"
   ],
-  "awards": [
-    "string"
-  ],
+  "awards": [],
   "address": {
-    "full": "string",
-    "line1": "string",
-    "line2": "string",
-    "city": "string",
-    "state": "string",
-    "postal_code": "string",
-    "country": "string"
+    "full": "1-5 West Street, London, WC2H 9NQ, United Kingdom",
+    "line1": "1-5 West Street",
+    "line2": "",
+    "city": "London",
+    "state": "",
+    "postal_code": "WC2H 9NQ",
+    "country": "United Kingdom"
   },
-  "neighborhood": "string",
-  "metro": "string",
-  "cross_street": "string",
-  "latitude": 0.0,
-  "longitude": 0.0,
-  "time_zone": "string",
-  "phone": "string",
-  "website": "string",
-  "facebook_url": "https://example.com/...",
+  "neighborhood": "Covent Garden",
+  "metro": "London",
+  "cross_street": "",
+  "latitude": 51.512802,
+  "longitude": -0.128012,
+  "time_zone": "BST",
+  "phone": "+1 555-0100",
+  "website": "https://ivycollection.com/restaurants/the-ivy-west-street/",
+  "facebook_url": "http://www.facebook.com/TheIvyWestSt/?fref=ts",
   "hours": [
-    "string"
+    "Mon, Wed 11:30–00:00",
+    "Tue, Sun 11:30–01:00",
+    "Thu–Sat 09:00–01:00"
   ],
-  "dress_code": "string",
-  "parking": "string",
-  "parking_details": "string",
-  "public_transit": "string",
-  "executive_chef": "string",
-  "entertainment": "string",
-  "catering": "string",
+  "dress_code": "Smart Casual",
+  "parking": "None",
+  "parking_details": "Our nearest parking is the Q-Park, Chinatown on Newport Place. WC2H 7PU (3 minutes’ walk from the restaurant).",
+  "public_transit": "The nearest tube station is Leicester Square.\nLeave by Exit 3 and turn right. Walk up Charing Cross Road and take the 2nd turning on your right into Litchfield Street. The entrance to the restaurant is around the left hand corner on West Street, opposite St Martin's Theatre.",
+  "executive_chef": "Patrizio Petrucci",
+  "entertainment": "",
+  "catering": "",
   "amenities": [
-    "string"
+    "Banquet",
+    "Bar/Lounge",
+    "Beer",
+    "Cocktails",
+    "Counter Seating"
   ],
   "payment_options": [
-    "string"
+    "AMEX",
+    "Mastercard",
+    "Visa"
   ],
   "outdoor_seating": false,
   "bar_seating": false,
-  "max_party_size": 0,
-  "booking_window_days": 0,
+  "max_party_size": 8,
+  "booking_window_days": 90,
   "takeout": false,
-  "order_online_url": "https://example.com/...",
-  "delivery_partners": [
-    {
-      "name": "string",
-      "url": "https://example.com/..."
-    }
-  ],
+  "order_online_url": "",
+  "delivery_partners": [],
   "private_dining": {
-    "available": false,
-    "description": "string",
-    "phone": "string",
-    "largest_capacity": 0,
+    "available": true,
+    "description": "Established in the heart of Theatre Land in London’s Covent Garden, The Ivy’s restaurant and private dining room are the epitome of glamour with iconic shimmering Central Dining Bar, signature harlequin stained-glass windows, oak panelling and striking contemporary art collection.",
+    "phone": "+1 555-0100",
+    "largest_capacity": 100,
     "rooms": [
       {
-        "name": "string",
-        "description": "string",
-        "max_capacity": 0
+        "name": "The Private Room",
+        "description": "The Private Room is a private-dining jewel in The Ivy’s crown. It boasts a stunning bespoke bar and an incredible collection of contemporary art that sits alongside the signature harlequin stained-glass windows and oak panelling. It creates an irresistibly elegant and alluring space, full of possibility. Whether a book launch, landmark celebration or cocktail party, The Private Room accommodates…",
+        "max_capacity": null
       }
     ]
   },
-  "profile_photo": "string",
+  "profile_photo": "https://resizer.otstatic.com/v4/photos/98912493-1?width=640&height=640",
   "photos": [
     {
-      "url": "https://example.com/...",
-      "category": "string",
-      "source": "string",
-      "width": 0,
-      "height": 0
+      "url": "https://resizer.otstatic.com/v3/photos/98912493-1",
+      "category": "other",
+      "source": "Yext",
+      "width": 2005,
+      "height": 1337
+    },
+    {
+      "url": "https://resizer.otstatic.com/v3/photos/53579255-2",
+      "category": "interior",
+      "source": "Restaurant",
+      "width": 4928,
+      "height": 3280
+    },
+    {
+      "url": "https://resizer.otstatic.com/v3/photos/94757694-2",
+      "category": "interior",
+      "source": "Restaurant",
+      "width": 3600,
+      "height": 2400
     }
   ],
-  "photo_count": 0,
+  "photo_count": 2024,
   "popular_dishes": [
     {
-      "name": "string",
-      "description": "string",
-      "review_count": 0,
-      "photo": "string"
+      "name": "Steak tartare",
+      "description": "Egg yolk capers cornichons shallots and toasted sourdough or gluten free toast",
+      "review_count": 10,
+      "photo": "https://resizer.otstatic.com/v4/photos/90032718-1?width=320&height=320"
+    },
+    {
+      "name": "Beef Wellington (for two)",
+      "description": "truffled mash green beans and red wine sauce (Cooking time 45 minutes)",
+      "review_count": 9,
+      "photo": "https://resizer.otstatic.com/v4/photos/91470146-1?width=320&height=320"
+    },
+    {
+      "name": "Minute Steak",
+      "description": "Thinly-beaten steak with peppercorn sauce onions thick cut chips and watercress (495 supplement)",
+      "review_count": 6,
+      "photo": ""
     }
   ],
   "experiences": [
     {
-      "experience_id": 0,
-      "name": "string",
-      "type": "string",
-      "description": "string",
-      "price_from": 0.0,
-      "currency": "USD",
-      "price_type": "string",
-      "start_date": "2026-01-01T12:00:00Z",
-      "end_date": "2026-01-01T12:00:00Z",
-      "bookable": false,
+      "experience_id": 774693,
+      "name": "New Year's Eve Set Dinner Menu",
+      "type": "Set menu",
+      "description": "£120 for a three-course menu, with Champagne on arrival. Ring in the New Year at The Ivy and make this New Year's Eve one to remember - soak up the glamour as the countdown to midnight builds, surrounded by the people who matter most.\nThis is more than a celebration. It's an evening of taste, tradition, and timeless style, wrapped in the sparkle only New Year's Eve can bring. A deposit of £20 per…",
+      "price_from": 20.0,
+      "currency": "GBP",
+      "price_type": "per person",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "bookable": true,
+      "sold_out": false
+    },
+    {
+      "experience_id": 799473,
+      "name": "Festive Set Menu",
+      "type": "Set menu",
+      "description": "Celebrate the magic of Christmas with our Festive Set Menu. Join us at The Original Ivy for a deliciously festive occasion, perfect for creating new holiday traditions. Our beautifully curated Set Menu is available at £65 for two-courses and £75 for three-courses and includes an Ivy Christmas Cracker, a side, tea or coffee. The Festive set menu features seasonal favourites, indulgent treats, and…",
+      "price_from": 65.0,
+      "currency": "GBP",
+      "price_type": "per person",
+      "start_date": "2026-11-04",
+      "end_date": "2026-12-29",
+      "bookable": true,
+      "sold_out": false
+    },
+    {
+      "experience_id": 834979,
+      "name": "Festive Group Menu",
+      "type": "Set menu",
+      "description": "£65 for two courses, £75 for three courses.\nCelebrate the magic of Christmas with our beautifully curated Festive Set Menu, complete with The Ivy Christmas cracker, a side, and tea or coffee — perfect for creating new holiday traditions.\nJoin us at The Ivy for a deliciously festive occasion, where the Festive Set Menu features seasonal favourites, indulgent treats, and a touch of The Ivy sparkle…",
+      "price_from": 10.0,
+      "currency": "GBP",
+      "price_type": "per person",
+      "start_date": "2026-11-04",
+      "end_date": "2026-12-29",
+      "bookable": true,
       "sold_out": false
     }
   ],
   "menus": [
     {
-      "title": "string",
-      "currency": "USD",
+      "title": "Festive A La Carte",
+      "currency": "GBP",
       "sections": [
         {
-          "title": "string",
-          "description": "string",
+          "title": "Starters",
+          "description": "",
           "items": [
             {
-              "name": "string",
-              "description": "string",
-              "price": 0.0
+              "name": "Butternut squash soup",
+              "description": "roasted chestnuts, wild mushrooms, mascarpone and Greek cress",
+              "price": 10.5
+            },
+            {
+              "name": "Tempura nobashi prawns",
+              "description": "wasabi mayonnaise, charred lime, citrus-pickled mooli and coriander cress",
+              "price": 15.95
+            }
+          ]
+        },
+        {
+          "title": "Mains",
+          "description": "",
+          "items": [
+            {
+              "name": "Miso aubergine",
+              "description": "red pepper tapenade, rose harissa couscous and coconut yoghurt",
+              "price": 24.25
+            },
+            {
+              "name": "Truffle-stuffed chicken breast",
+              "description": "wild mushrooms, celeriac purée, watercress and chicken jus",
+              "price": 22.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Festive Set Menu",
+      "currency": "GBP",
+      "sections": [
+        {
+          "title": "Festive Set Menu",
+          "description": "",
+          "items": [
+            {
+              "name": "Truffle arancini",
+              "description": "Fried Arborio rice balls with truffle cheese",
+              "price": 8.75
+            },
+            {
+              "name": "Caviar and crisps",
+              "description": "Imperial caviar, golden potatoes, sour cream, Parmesan and chives",
+              "price": 27.5
+            }
+          ]
+        },
+        {
+          "title": "Sides",
+          "description": "Please choose one of the following sides:",
+          "items": [
+            {
+              "name": "Brussels sprouts",
+              "description": "Chestnuts and cranberries",
+              "price": null
+            },
+            {
+              "name": "Pigs in blankets",
+              "description": "",
+              "price": 6.95
             }
           ]
         }
@@ -215,40 +336,85 @@ Values are type placeholders from the API's published schema, not real data.
   ],
   "reviews": [
     {
-      "review_id": "1234567890",
-      "text": "string",
-      "rating": 0.0,
-      "food": 0.0,
-      "service": 0.0,
-      "ambience": 0.0,
-      "value": 0.0,
-      "noise": "string",
-      "author": "string",
-      "author_metro": "string",
+      "review_id": "OT-98928-2110432571-370062267077",
+      "text": "Ideal for a special dinner before seeing a show or for a special occasion, price for everyday dining",
+      "rating": 4.0,
+      "food": 4.0,
+      "service": 4.0,
+      "ambience": 4.0,
+      "value": 3.0,
+      "noise": "Energetic",
+      "author": "Joanne",
+      "author_metro": "Buckinghamshire",
       "author_review_count": 0,
-      "submitted_at": "2026-01-01T12:00:00Z",
-      "dined_at": "2026-01-01T12:00:00Z",
+      "submitted_at": "2026-12-15T12:09:13Z",
+      "dined_at": "2026-12-14T17:30:00+00:00",
       "helpful_votes": 0,
-      "restaurant_reply": "string",
+      "restaurant_reply": "",
+      "photos": []
+    },
+    {
+      "review_id": "OT-98928-2110435263-310103881051",
+      "text": "We had a very enjoyable evening. Ages in our party ranged from 12 to 84 years.",
+      "rating": 5.0,
+      "food": 5.0,
+      "service": 5.0,
+      "ambience": 5.0,
+      "value": 4.0,
+      "noise": "Moderate",
+      "author": "Mark",
+      "author_metro": "London",
+      "author_review_count": 1,
+      "submitted_at": "2026-12-14T19:53:59Z",
+      "dined_at": "2026-12-13T18:00:00+00:00",
+      "helpful_votes": 0,
+      "restaurant_reply": "",
+      "photos": []
+    },
+    {
+      "review_id": "OT-98928-2110436238-340057471774",
+      "text": "Lovely experience and festive pudding and cocktail lovely",
+      "rating": 5.0,
+      "food": 5.0,
+      "service": 5.0,
+      "ambience": 5.0,
+      "value": 5.0,
+      "noise": "Moderate",
+      "author": "Natalie",
+      "author_metro": "London",
+      "author_review_count": 1,
+      "submitted_at": "2026-12-14T12:37:03Z",
+      "dined_at": "2026-12-13T17:00:00+00:00",
+      "helpful_votes": 0,
+      "restaurant_reply": "",
       "photos": [
-        "string"
+        "https://resizer.otstatic.com/v4/photos/99603560-1?width=752&height=752",
+        "https://resizer.otstatic.com/v4/photos/99603559-1?width=752&height=752"
       ]
     }
   ],
   "faqs": [
     {
-      "question": "string",
-      "answer": "string"
+      "question": "What is this restaurant's stand-out or favorite dish?",
+      "answer": "The shepherd’s pie is a recurring favourite, several guests praise it and it appears on the menu as the Festive shepherd’s pie."
+    },
+    {
+      "question": "Does this restaurant serve alcohol?",
+      "answer": "Yes, The Original Ivy serves alcohol: the menu lists cocktails (for example the Bear Paloma £12.95) and sparkling wine by the glass (Laurent‑Perrier La Cuvée £18.50), and guests praise its cocktails and wine list."
+    },
+    {
+      "question": "Does this restaurant have outdoor seating?",
+      "answer": "Yes, guests have dined on the attractive front patio, enjoying warm-weather meals there."
     }
   ],
   "featured_in": [
     {
-      "title": "string",
-      "url": "https://example.com/...",
-      "summary": "string"
+      "title": "Restaurant review: The Original Ivy, West End",
+      "url": "https://www.thelondoneconomic.com/food-drink/restaurant-review-the-original-ivy-west-end-400860",
+      "summary": "The review praises the restaurant’s lively, elegant dining room, attentive service and classic dishes, including crispy duck salad, shepherd’s pie and Rhum Au Baba. Despite slow dessert service, the reviewer says it is a must-visit and felt very well looked after."
     }
   ],
-  "time_taken": 0.0,
+  "time_taken": 5.99,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -292,68 +458,168 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "keywords": "string",
-  "metro_id": 0,
-  "search_latitude": 0.0,
-  "search_longitude": 0.0,
-  "total_results": 0,
-  "count": 0,
-  "search_url": "https://example.com/...",
+  "query": "sushi san francisco",
+  "keywords": "sushi",
+  "metro_id": 4,
+  "search_latitude": 37.7829745,
+  "search_longitude": -122.4182459,
+  "total_results": 86,
+  "count": 50,
+  "search_url": "https://www.opentable.com/s?term=sushi+san+francisco",
   "restaurants": [
     {
-      "position": 0,
-      "restaurant_id": 0,
-      "name": "string",
-      "url": "https://example.com/...",
-      "cuisine": "string",
-      "dining_style": "string",
-      "price_band": "string",
-      "price_level": 0,
-      "currency_symbol": "string",
-      "rating": 0.0,
-      "review_count": 0,
-      "recent_bookings": 0,
-      "neighborhood": "string",
+      "restaurant_id": 108919,
+      "name": "Roka Akor - San Francisco",
+      "url": "https://www.opentable.com/r/roka-akor-san-francisco",
+      "cuisine": "Steakhouse",
+      "dining_style": "Casual Elegant",
+      "price_band": "$50 and over",
+      "price_level": 4,
+      "currency_symbol": "$",
+      "rating": 4.7,
+      "review_count": 2549,
+      "recent_bookings": 71,
+      "neighborhood": "Financial District / Embarcadero",
       "address": {
-        "full": "string",
-        "line1": "string",
-        "line2": "string",
-        "city": "string",
-        "state": "string",
-        "postal_code": "string",
-        "country": "string"
+        "full": "801 Montgomery Street, San Francisco, CA 94133",
+        "line1": "801 Montgomery Street",
+        "line2": "",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal_code": "94133",
+        "country": ""
       },
-      "latitude": 0.0,
-      "longitude": 0.0,
-      "phone": "string",
-      "description": "string",
-      "review_highlight": "string",
+      "latitude": 37.7965511,
+      "longitude": -122.4038752,
+      "phone": "+1 555-0100",
+      "description": "Roka Akor is a premier steakhouse serving the finest steak, seafood, and sushi. Renowned for our exquisite Japanese Wagyu and Certified Kobe Beef, we are part of an elite group of fewer than 40 restaurants in the U.S. licensed to serve this coveted delicacy. All of our meats and vegetables are expertly grilled to perfection over an Open Flame Charcoal Robata Grill. Elevate your dining experience…",
+      "review_highlight": "The Omakase experience for two was excellent. all of the preparations were elegant.",
       "photos": [
-        "string"
+        "https://resizer.otstatic.com/v4/photos/67409004-3?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/69245138-2?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/69245146-2?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/69245151-2?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/69245143-2?width=640&height=360"
+      ],
+      "outdoor_seating": true,
+      "bar_seating": true,
+      "max_party_size": 8,
+      "private_dining": true,
+      "takeout": true,
+      "order_online_url": "https://www.doordash.com/store/roka-akor-san-francisco-3307/",
+      "delivery_partners": [
+        {
+          "name": "Uber Eats",
+          "url": "https://ubertrk.com/c/2606859/811249/5714?prodsku=68b4763e-e2e3-40e3-beee-7477dfab1831&u=https%3A%2F%2Fwww.ubereats.com%2Fstore%2Froka-akor-san-francisco%2FaLR2PuLjQOO-7nR336sYMQ%3Futm_campaign%3DCM2087649-affiliates-impactradius_1_-99_US-National_e_all_acq_cpa_en-us_%7Birmpname%7D_click-%7Bclickid%7D&intsrc=CATF_5854"
+        }
+      ],
+      "awards": [],
+      "offers": [],
+      "just_added": false,
+      "position": 3
+    },
+    {
+      "restaurant_id": 212743,
+      "name": "Okane",
+      "url": "https://www.opentable.com/okane",
+      "cuisine": "Japanese",
+      "dining_style": "Casual Dining",
+      "price_band": "$30 and under",
+      "price_level": 2,
+      "currency_symbol": "$",
+      "rating": 4.6,
+      "review_count": 565,
+      "recent_bookings": 15,
+      "neighborhood": "SOMA",
+      "address": {
+        "full": "669 Townsend Street, San Francisco, CA 94103",
+        "line1": "669 Townsend Street",
+        "line2": "",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal_code": "94103",
+        "country": ""
+      },
+      "latitude": 37.770498,
+      "longitude": -122.4029764,
+      "phone": "+1 555-0100",
+      "description": "Okane specializes in izakaya and sushi, providing the Bay Area with an engaging new dining and drinking option that affords guests one of the City’s most authentic Japanese izakaya experiences with an emphasis on traditional dishes.",
+      "review_highlight": "The same fantastic atmosphere and excellent food quality I have come to expect with exceptional service that never ceases to rise to new levels. ￼",
+      "photos": [
+        "https://resizer.otstatic.com/v4/photos/69516734-2?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/26434411-5?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/69516763-2?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/69516762-2?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/52971821-2?width=640&height=360"
       ],
       "outdoor_seating": false,
       "bar_seating": false,
-      "max_party_size": 0,
+      "max_party_size": 8,
       "private_dining": false,
       "takeout": false,
-      "order_online_url": "https://example.com/...",
+      "order_online_url": "",
+      "delivery_partners": [],
+      "awards": [
+        "MICHELIN",
+        "MICHELIN"
+      ],
+      "offers": [],
+      "just_added": false,
+      "position": 24
+    },
+    {
+      "restaurant_id": 212161,
+      "name": "Hana Japan Steak & Seafood - Berkeley",
+      "url": "https://www.opentable.com/hana-japan-steak-seafood-berkeley",
+      "cuisine": "Japanese (Hibachi)",
+      "dining_style": "Casual Dining",
+      "price_band": "$31 to $50",
+      "price_level": 3,
+      "currency_symbol": "$",
+      "rating": 4.5,
+      "review_count": 535,
+      "recent_bookings": 12,
+      "neighborhood": "Berkeley",
+      "address": {
+        "full": "235 University Avenue, Berkeley Marina, Berkeley, CA 94710",
+        "line1": "235 University Avenue",
+        "line2": "Berkeley Marina",
+        "city": "Berkeley",
+        "state": "CA",
+        "postal_code": "94710",
+        "country": ""
+      },
+      "latitude": 37.864191,
+      "longitude": -122.3133484,
+      "phone": "+1 555-0100",
+      "description": "A local family-owned favorite since 1978, Hana Japan Steak & Seafood in Berkeley brings together fire, flavor, and a chef-led hibachi experience that makes dinner feel like a celebration. Every reservation is for our interactive teppanyaki tables, where skilled chefs cook steak, seafood, chicken, and vegetables in front of you with showmanship and crowd-favorite moments like the onion…",
+      "review_highlight": "It was a great Birthday experience and shout out to the chef he was amazing",
+      "photos": [
+        "https://resizer.otstatic.com/v4/photos/62515928-4?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/26595815-3?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/69136492-2?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/52961897-2?width=640&height=360",
+        "https://resizer.otstatic.com/v4/photos/69136523-2?width=640&height=360"
+      ],
+      "outdoor_seating": false,
+      "bar_seating": true,
+      "max_party_size": 24,
+      "private_dining": false,
+      "takeout": true,
+      "order_online_url": "https://order.toasttab.com/online/hana-japan-berkeley-235-university-avenue",
       "delivery_partners": [
         {
-          "name": "string",
-          "url": "https://example.com/..."
+          "name": "Uber Eats",
+          "url": "https://ubertrk.com/c/2606859/811249/5714?prodsku=5ce26891-dbf7-47db-8d24-2b04a2a0b128&u=https%3A%2F%2Fwww.ubereats.com%2Fsan-francisco%2Ffood-delivery%2Fhana-japan-steak-%2526-seafood%2FXOJokdv3R9uNJCsEoqCxKA%2F%3Futm_campaign%3Daffiliate-ir-%7Birmpname%7D_1_-99_national_e_all_acq_cpa_en_click-%7Bclickid%7D&intsrc=CATF_5854"
         }
       ],
-      "awards": [
-        "string"
-      ],
-      "offers": [
-        "string"
-      ],
-      "just_added": false
+      "awards": [],
+      "offers": [],
+      "just_added": false,
+      "position": 45
     }
   ],
-  "time_taken": 0.0,
+  "time_taken": 8.45,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
