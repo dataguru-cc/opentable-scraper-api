@@ -1,8 +1,8 @@
 """OpenTable scraper API: Scrapy spider example.
 
 Runs DataGuru's OpenTable APIs and prints the JSON they return:
-  - OpenTable Restaurant Details: $0.02 per successful request ($20.00 per 1,000)
-  - OpenTable Restaurant Search: $0.02 per successful request ($20.00 per 1,000)
+  - OpenTable Restaurant Details: $0.0047 per successful request ($4.70 per 1,000)
+  - OpenTable Restaurant Search: $0.0059 per request ($5.90 per 1,000)
 
 Setup:
     pip install -r requirements.txt

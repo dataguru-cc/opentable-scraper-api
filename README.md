@@ -2,14 +2,14 @@
 
 Scrape OpenTable with a JSON API. This repo has working Python examples for DataGuru's OpenTable scraper APIs: OpenTable Restaurant Details and OpenTable Restaurant Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.02 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0047 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## OpenTable APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [OpenTable Restaurant Details](#opentable-restaurant-details) | Get an OpenTable restaurant from its URL, including cuisine, price band, detailed diner ratings, review summary, recent reviews, address and coordinates, contact details, hours, dress code, amenities, menus, experiences, popular dishes, photos, private dining and FAQs. | $0.02 | [https://dataguru.cc/apis/opentable-restaurant-details/](https://dataguru.cc/apis/opentable-restaurant-details/) |
-| [OpenTable Restaurant Search](#opentable-restaurant-search) | Search OpenTable restaurants by cuisine, name or keyword in a city and get matching restaurants with cuisine, price band, diner ratings, review counts, neighborhood, address, coordinates, phone, photos and takeout options. | $0.02 | [https://dataguru.cc/apis/opentable-restaurant-search/](https://dataguru.cc/apis/opentable-restaurant-search/) |
+| [OpenTable Restaurant Details](#opentable-restaurant-details) | Get an OpenTable restaurant from its URL, including cuisine, price band, detailed diner ratings, review summary, recent reviews, address and coordinates, contact details, hours, dress code, amenities, menus, experiences, popular dishes, photos, private dining and FAQs. | $0.0047 | [https://dataguru.cc/apis/opentable-restaurant-details/](https://dataguru.cc/apis/opentable-restaurant-details/) |
+| [OpenTable Restaurant Search](#opentable-restaurant-search) | Search OpenTable restaurants by cuisine, name or keyword in a city and get matching restaurants with cuisine, price band, diner ratings, review counts, neighborhood, address, coordinates, phone, photos and takeout options. | $0.0059 | [https://dataguru.cc/apis/opentable-restaurant-search/](https://dataguru.cc/apis/opentable-restaurant-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get an OpenTable restaurant from its URL, including cuisine, price band, detailed diner ratings, review summary, recent reviews, address and coordinates, contact details, hours, dress code, amenities, menus, experiences, popular dishes, photos, private dining and FAQs.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opentable/restaurants/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0047 per successful request ($4.70 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/opentable-restaurant-details/
 - Documentation: https://dataguru.cc/documentation/opentable-restaurant-details/
@@ -433,7 +433,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search OpenTable restaurants by cuisine, name or keyword in a city and get matching restaurants with cuisine, price band, diner ratings, review counts, neighborhood, address, coordinates, phone, photos and takeout options.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opentable/restaurants/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0059 per request ($5.90 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/opentable-restaurant-search/
 - Documentation: https://dataguru.cc/documentation/opentable-restaurant-search/
