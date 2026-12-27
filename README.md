@@ -45,7 +45,7 @@ Get an OpenTable restaurant from its URL, including cuisine, price band, detaile
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opentable/restaurants/details`
 - Price: $0.0047 per successful request ($4.70 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/opentable-restaurant-details/
 - Documentation: https://dataguru.cc/documentation/opentable-restaurant-details/
 
@@ -434,7 +434,7 @@ Search OpenTable restaurants by cuisine, name or keyword in a city and get match
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opentable/restaurants/search`
 - Price: $0.0059 per request ($5.90 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/opentable-restaurant-search/
 - Documentation: https://dataguru.cc/documentation/opentable-restaurant-search/
 
